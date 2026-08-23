@@ -1,0 +1,19 @@
+[build-system]
+requires = ["flit_core >=3.2,<4"]
+build-backend = "flit_core.buildapi"
+
+[project]
+name = "mini_llm_tokenizer"
+version = "0.1.0"
+description = "A lightweight byte-level BPE tokenizer implementation from scratch."
+readme = "README.md"
+authors = [{ name = "Maintainer" }]
+license = { file = "LICENSE" }
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+mini-tok = "mini_llm_tokenizer.cli:main"
+
+[project.optional-dependencies]
+dev = ["pytest"]
